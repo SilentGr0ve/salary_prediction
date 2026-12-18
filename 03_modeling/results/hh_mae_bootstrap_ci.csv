@@ -1,0 +1,2 @@
+﻿model,test_n,mae_rub,mae_ci95_low_rub,mae_ci95_high_rub,bootstrap_repeats
+HistGradientBoosting,1663,39105.557339832434,36610.69887696764,41781.57996769045,2000
