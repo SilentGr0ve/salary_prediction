@@ -1,0 +1,7 @@
+{
+  "days": 30,
+  "pause_seconds": 0.5,
+  "cities": ["Россия"],
+  "queries": [""],
+  "priority_devops_sre": true
+}
