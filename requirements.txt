@@ -1,0 +1,11 @@
+# Этап 1 — выгрузка данных
+requests
+
+# Этапы 2–4 — ноутбуки (чистка, моделирование, EDA)
+pandas
+numpy
+matplotlib
+scikit-learn
+seaborn
+scipy
+joblib

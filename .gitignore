@@ -1,0 +1,14 @@
+secrets.env
+.token_cache.json
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+.idea/
+
+.DS_Store
+
+# Сырые данные этапа выгрузки (большой объём)
+01_data_collection/data/
