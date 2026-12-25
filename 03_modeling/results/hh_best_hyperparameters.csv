@@ -1,3 +1,3 @@
 ﻿model,cv_mae_rub,cv_mae_std_rub,best_params,n_candidates
 HistGradientBoosting (tuned),38209.94629242516,765.7683164724294,"{'regressor__min_samples_leaf': 15, 'regressor__max_leaf_nodes': 7, 'regressor__max_iter': 280, 'regressor__learning_rate': 0.07, 'regressor__l2_regularization': 1.0}",10
-Random Forest (tuned),38915.840972954946,949.0543677172632,"{'regressor__n_estimators': 160, 'regressor__min_samples_leaf': 2, 'regressor__max_features': 0.6, 'regressor__max_depth': 12}",8
+Random Forest (tuned),38935.551542838206,918.4681136175474,"{'regressor__n_estimators': 160, 'regressor__min_samples_leaf': 2, 'regressor__max_features': 0.6, 'regressor__max_depth': 12}",8
