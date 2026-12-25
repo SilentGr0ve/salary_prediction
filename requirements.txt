@@ -1,11 +1,17 @@
-# Этап 1 — выгрузка данных
-requests
+# Проверенное окружение для локального запуска на Python 3.12
+# Сбор вакансий
+requests==2.34.2
 
-# Этапы 2–4 — ноутбуки (чистка, моделирование, EDA)
-pandas
-numpy
-matplotlib
-scikit-learn
-seaborn
-scipy
-joblib
+# Очистка, моделирование и анализ
+numpy==2.0.2
+pandas==2.2.3
+matplotlib==3.10.0
+seaborn==0.13.2
+scipy==1.15.3
+# Версия scikit-learn совпадает с версией в hh_best_salary_model.joblib
+scikit-learn==1.6.1
+joblib==1.5.2
+
+# Локальный запуск ноутбуков
+jupyterlab==4.7.0
+ipykernel==7.4.0
